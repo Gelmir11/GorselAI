@@ -1,0 +1,16 @@
+# Build artifacts
+ai-image-app/build/
+dist/
+__pycache__/
+*.pyc
+
+# Large model files (>100MB, GitHub limit)
+ai-image-app/model*/
+*.lnk
+
+# PyInstaller
+*.spec
+
+# Temp files
+gh_setup.bat
+setup_git_auth.bat
